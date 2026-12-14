@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://tabs-generous-forbes-exclusion.trycloudflare.com/api/:path*"
+      "destination": "https://briefready-vnic.tail42f18c.ts.net/api/:path*"
     }
   ]
 }
