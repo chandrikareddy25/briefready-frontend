@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://tabs-generous-forbes-exclusion.trycloudflare.com/api/:path*"
+    }
+  ]
+}
