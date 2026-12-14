@@ -1,0 +1,88 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+
+  /* Brand palette */
+  --ivory: #F7F4ED;
+  --porcelain: #FFFFFF;
+  --forest: #29483D;
+  --forest-light: #3B5D50;
+  --champagne: #C5A46D;
+  --sage: #A5B5A1;
+  --taupe: #A99B8A;
+
+  /* Interface colours */
+  --text-primary: #29352F;
+  --text-secondary: #77766E;
+  --border: #E9E4DA;
+  --success: #64836B;
+  --warning: #C49A55;
+  --danger: #B86C63;
+
+  background: var(--ivory);
+  color: var(--text-primary);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--ivory);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  background: #DCCBA9;
+  color: var(--forest);
+}
+
+/* Editorial headings */
+.serif-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Refined scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CFC8B9;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}

@@ -1,0 +1,455 @@
+
+{
+  "dataset_version": "1.0",
+  "scenarios": [
+    {
+      "id": "SC001",
+      "name": "Business Corporate Website",
+      "category": "business_website",
+      "original_request": "I need a professional website for my company. It should explain our services, show our work and allow customers to contact us. It should look modern and work on phones.",
+      "requirements": [
+        {"code": "FR001", "type": "functional", "title": "Service information", "description": "The website must display the company's services and their descriptions.", "priority": "High"},
+        {"code": "FR002", "type": "functional", "title": "Portfolio section", "description": "The website must display examples of previous work.", "priority": "Medium"},
+        {"code": "FR003", "type": "functional", "title": "Contact form", "description": "Visitors must be able to submit an enquiry through a contact form.", "priority": "High"},
+        {"code": "NFR001", "type": "non_functional", "title": "Responsive design", "description": "The website must adapt to mobile and desktop screen sizes.", "priority": "High"}
+      ],
+      "ambiguities": [
+        "The meaning of modern design is not defined.",
+        "The number of service pages and portfolio items is unknown.",
+        "Contact form submission and notification behaviour are unspecified."
+      ],
+      "clarification_questions": [
+        "Do you have reference websites or a preferred design style?",
+        "How many services and portfolio items should be displayed?",
+        "Who should receive contact form enquiries?"
+      ],
+      "sample_client_responses": [
+        {"question": "Do you have reference websites or a preferred design style?", "response": "We prefer a clean, minimal design with our company colours."},
+        {"question": "How many services and portfolio items should be displayed?", "response": "We have five services and approximately ten portfolio items."},
+        {"question": "Who should receive contact form enquiries?", "response": "Enquiries should be sent to our company email address."}
+      ],
+      "acceptance_criteria": [
+        "A visitor can view all five service offerings.",
+        "The portfolio displays the agreed work examples.",
+        "The contact form accepts the required fields and provides a submission confirmation.",
+        "The website layout is usable at agreed mobile and desktop screen sizes."
+      ],
+      "evidence_examples": [
+        {"type": "screenshot", "description": "Screenshots showing the home, services and portfolio pages.", "supports": ["FR001", "FR002"]},
+        {"type": "video", "description": "Recording demonstrating contact form submission.", "supports": ["FR003"]},
+        {"type": "screenshots", "description": "Desktop and mobile layout screenshots.", "supports": ["NFR001"]}
+      ],
+      "sample_assessment": [
+        {"criterion": "Service information is displayed.", "status": "Supported", "explanation": "The supplied page screenshots show the service section.", "limitation": "The screenshots do not establish whether all service content is current."},
+        {"criterion": "Contact form submits enquiries.", "status": "Insufficient Evidence", "explanation": "No submission demonstration or test result was supplied.", "limitation": "A screenshot of the form alone cannot prove that submission works."}
+      ]
+    },
+    {
+      "id": "SC002",
+      "name": "Technical SaaS Website",
+      "category": "technical_software",
+      "original_request": "Build a website for our software product. Explain its features, show pricing plans, let visitors sign up and provide documentation for developers.",
+      "requirements": [
+        {"code": "FR001", "type": "functional", "title": "Product features", "description": "Display the software product's features and benefits.", "priority": "High"},
+        {"code": "FR002", "type": "functional", "title": "Pricing plans", "description": "Display available subscription plans and their prices.", "priority": "High"},
+        {"code": "FR003", "type": "functional", "title": "User registration", "description": "Allow visitors to create an account.", "priority": "High"},
+        {"code": "FR004", "type": "functional", "title": "Developer documentation", "description": "Provide documentation describing how developers use the product.", "priority": "Medium"}
+      ],
+      "ambiguities": [
+        "Subscription billing rules are not defined.",
+        "Registration requirements and authentication method are unspecified.",
+        "Documentation format and level of technical detail are unclear."
+      ],
+      "clarification_questions": [
+        "Are subscriptions billed monthly, annually, or both?",
+        "Should registration require email verification?",
+        "Should developer documentation include API examples?"
+      ],
+      "sample_client_responses": [
+        {"question": "Are subscriptions billed monthly, annually, or both?", "response": "Both monthly and annual plans are required."},
+        {"question": "Should registration require email verification?", "response": "Yes, users must verify their email."},
+        {"question": "Should developer documentation include API examples?", "response": "Yes, include API endpoints and example requests."}
+      ],
+      "acceptance_criteria": [
+        "All agreed product features are displayed.",
+        "Monthly and annual subscription prices are visible.",
+        "Registration includes the agreed email verification process.",
+        "Developer documentation includes API endpoints and example requests."
+      ],
+      "evidence_examples": [
+        {"type": "screenshot", "description": "Product feature and pricing pages.", "supports": ["FR001", "FR002"]},
+        {"type": "video", "description": "Registration and email verification demonstration.", "supports": ["FR003"]},
+        {"type": "pdf", "description": "Developer documentation containing API examples.", "supports": ["FR004"]}
+      ],
+      "sample_assessment": [
+        {"criterion": "Pricing plans are displayed.", "status": "Supported", "explanation": "The submitted screenshot shows both pricing options.", "limitation": "It does not verify that billing transactions work."},
+        {"criterion": "Email verification works.", "status": "Insufficient Evidence", "explanation": "Only the registration page screenshot was submitted.", "limitation": "A screenshot cannot demonstrate email delivery or verification."}
+      ]
+    },
+    {
+      "id": "SC003",
+      "name": "Sales and Lead Generation Website",
+      "category": "sales_marketing",
+      "original_request": "We want a marketing website to attract potential customers. Visitors should be able to learn about our product, request a demo and leave their contact details. We also want to see leads.",
+      "requirements": [
+        {"code": "FR001", "type": "functional", "title": "Product landing page", "description": "Explain the product and its benefits to potential customers.", "priority": "High"},
+        {"code": "FR002", "type": "functional", "title": "Demo request", "description": "Allow visitors to request a product demonstration.", "priority": "High"},
+        {"code": "FR003", "type": "functional", "title": "Lead collection", "description": "Collect contact details from interested visitors.", "priority": "High"},
+        {"code": "FR004", "type": "functional", "title": "Lead dashboard", "description": "Display collected leads for authorized users.", "priority": "Medium"}
+      ],
+      "ambiguities": [
+        "Required lead information is not specified.",
+        "Demo scheduling rules are unclear.",
+        "Lead dashboard permissions are unspecified."
+      ],
+      "clarification_questions": [
+        "Which contact fields should be mandatory?",
+        "Should visitors choose a demo time or simply submit a request?",
+        "Who should be allowed to view collected leads?"
+      ],
+      "sample_client_responses": [
+        {"question": "Which contact fields should be mandatory?", "response": "Name, business email and company name."},
+        {"question": "Should visitors choose a demo time or simply submit a request?", "response": "They should submit a request and our sales team will contact them."},
+        {"question": "Who should be allowed to view collected leads?", "response": "Only sales administrators."}
+      ],
+      "acceptance_criteria": [
+        "The landing page explains the product and its benefits.",
+        "Visitors can submit demo requests.",
+        "Lead records contain the agreed mandatory fields.",
+        "Only authorized sales administrators can access the lead dashboard."
+      ],
+      "evidence_examples": [
+        {"type": "screenshot", "description": "Landing page and lead dashboard screenshots.", "supports": ["FR001", "FR004"]},
+        {"type": "video", "description": "Demonstration of submitting a demo request.", "supports": ["FR002", "FR003"]},
+        {"type": "test_result", "description": "Access-control test results for the lead dashboard.", "supports": ["FR004"]}
+      ],
+      "sample_assessment": [
+        {"criterion": "Visitors can request a demo.", "status": "Supported", "explanation": "A recording shows the demo request being submitted.", "limitation": "It does not establish whether sales staff receive notifications."},
+        {"criterion": "Only authorized users can access leads.", "status": "Insufficient Evidence", "explanation": "No access-control test was provided.", "limitation": "A dashboard screenshot cannot prove access restrictions."}
+      ]
+    },
+    {
+      "id": "SC004",
+      "name": "E-commerce Store",
+      "category": "ecommerce",
+      "original_request": "I need an online store to sell clothes. Customers should browse products, add items to cart, pay online and track their orders. I need to manage products too.",
+      "requirements": [
+        {"code": "FR001", "type": "functional", "title": "Product catalogue", "description": "Display products with images, descriptions and prices.", "priority": "High"},
+        {"code": "FR002", "type": "functional", "title": "Shopping cart", "description": "Allow customers to add and remove products from a cart.", "priority": "High"},
+        {"code": "FR003", "type": "functional", "title": "Online payment", "description": "Allow customers to complete purchases using an agreed payment provider.", "priority": "High"},
+        {"code": "FR004", "type": "functional", "title": "Order tracking", "description": "Allow customers to view the status of their orders.", "priority": "Medium"},
+        {"code": "FR005", "type": "functional", "title": "Product administration", "description": "Allow authorized administrators to manage products.", "priority": "High"}
+      ],
+      "ambiguities": [
+        "Supported payment methods are unspecified.",
+        "Shipping and delivery rules are not defined.",
+        "Order tracking information source is unclear.",
+        "Product variants such as size and colour are not specified."
+      ],
+      "clarification_questions": [
+        "Which payment methods should be supported?",
+        "Which delivery locations and shipping rules apply?",
+        "Should tracking use a courier integration or manual status updates?",
+        "Which product variations should customers be able to select?"
+      ],
+      "sample_client_responses": [
+        {"question": "Which payment methods should be supported?", "response": "Cards and UPI through a payment gateway."},
+        {"question": "Which delivery locations and shipping rules apply?", "response": "Initially, delivery within India."},
+        {"question": "Should tracking use a courier integration or manual status updates?", "response": "Manual order status updates are sufficient for the first version."},
+        {"question": "Which product variations should customers be able to select?", "response": "Size and colour."}
+      ],
+      "acceptance_criteria": [
+        "Customers can browse products and view prices.",
+        "Customers can add and remove products from the cart.",
+        "A test purchase can be completed through the agreed payment integration.",
+        "Customers can view manually updated order statuses.",
+        "Administrators can add, edit and remove products."
+      ],
+      "evidence_examples": [
+        {"type": "screenshots", "description": "Product catalogue and cart screenshots.", "supports": ["FR001", "FR002"]},
+        {"type": "test_result", "description": "Payment provider test transaction result.", "supports": ["FR003"]},
+        {"type": "video", "description": "Order tracking and product administration demonstration.", "supports": ["FR004", "FR005"]}
+      ],
+      "sample_assessment": [
+        {"criterion": "Product catalogue is displayed.", "status": "Supported", "explanation": "Submitted screenshots show product listings and prices.", "limitation": "Product inventory accuracy is not established."},
+        {"criterion": "Online payments work.", "status": "Insufficient Evidence", "explanation": "No payment test result was supplied.", "limitation": "A checkout screenshot does not prove successful payment processing."}
+      ]
+    },
+    {
+      "id": "SC005",
+      "name": "Education and Learning Portal",
+      "category": "education",
+      "original_request": "Create a learning portal where students can sign in, access courses, watch lessons, download materials and see their progress. Teachers should upload lessons.",
+      "requirements": [
+        {"code": "FR001", "type": "functional", "title": "Student access", "description": "Allow students to sign in and access available learning content.", "priority": "High"},
+        {"code": "FR002", "type": "functional", "title": "Course lessons", "description": "Display lessons and their associated learning materials.", "priority": "High"},
+        {"code": "FR003", "type": "functional", "title": "Material downloads", "description": "Allow students to download course materials.", "priority": "Medium"},
+        {"code": "FR004", "type": "functional", "title": "Progress tracking", "description": "Display student learning progress.", "priority": "Medium"},
+        {"code": "FR005", "type": "functional", "title": "Teacher content management", "description": "Allow teachers to upload and manage lessons.", "priority": "High"}
+      ],
+      "ambiguities": [
+        "Student and teacher permissions are not defined.",
+        "Supported lesson formats are unclear.",
+        "Progress calculation rules are unspecified."
+      ],
+      "clarification_questions": [
+        "What permissions should students and teachers have?",
+        "Should lessons support video, PDF, text, or other formats?",
+        "How should student progress be calculated?"
+      ],
+      "sample_client_responses": [
+        {"question": "What permissions should students and teachers have?", "response": "Students can view lessons and teachers can upload and edit them."},
+        {"question": "Should lessons support video, PDF, text, or other formats?", "response": "Video and PDF are required."},
+        {"question": "How should student progress be calculated?", "response": "Based on lessons marked as completed."}
+      ],
+      "acceptance_criteria": [
+        "Students can access assigned learning content.",
+        "Lessons support the agreed video and PDF formats.",
+        "Students can download available PDF materials.",
+        "Progress reflects lessons marked as completed.",
+        "Teachers can upload and edit lessons."
+      ],
+      "evidence_examples": [
+        {"type": "video", "description": "Student sign-in and lesson access demonstration.", "supports": ["FR001", "FR002"]},
+        {"type": "screenshot", "description": "Course material and progress screens.", "supports": ["FR003", "FR004"]},
+        {"type": "video", "description": "Teacher uploading a lesson.", "supports": ["FR005"]}
+      ],
+      "sample_assessment": [
+        {"criterion": "Teachers can upload lessons.", "status": "Supported", "explanation": "A video demonstrates lesson upload.", "limitation": "It does not establish file-size limits or all supported formats."},
+        {"criterion": "Progress is calculated correctly.", "status": "Insufficient Evidence", "explanation": "A progress screen was supplied without test cases.", "limitation": "The calculation logic cannot be confirmed from appearance alone."}
+      ]
+    },
+    {
+      "id": "SC006",
+      "name": "Clinic Appointment Website",
+      "category": "healthcare",
+      "original_request": "We need a website for our clinic. Patients should see available doctors, book appointments and receive confirmation. The clinic staff should manage appointments.",
+      "requirements": [
+        {"code": "FR001", "type": "functional", "title": "Doctor information", "description": "Display doctor profiles and available services.", "priority": "High"},
+        {"code": "FR002", "type": "functional", "title": "Appointment booking", "description": "Allow patients to select an available appointment slot.", "priority": "High"},
+        {"code": "FR003", "type": "functional", "title": "Booking confirmation", "description": "Provide confirmation after successful appointment booking.", "priority": "High"},
+        {"code": "FR004", "type": "functional", "title": "Appointment administration", "description": "Allow clinic staff to view and manage appointments.", "priority": "High"}
+      ],
+      "ambiguities": [
+        "Appointment duration is unspecified.",
+        "Cancellation and rescheduling rules are unclear.",
+        "Confirmation channel is not defined.",
+        "Staff access permissions are unspecified."
+      ],
+      "clarification_questions": [
+        "How long should each appointment slot be?",
+        "Can patients cancel or reschedule appointments?",
+        "Should confirmations be sent by email, SMS, or both?",
+        "Which staff members can manage appointments?"
+      ],
+      "sample_client_responses": [
+        {"question": "How long should each appointment slot be?", "response": "Thirty minutes per appointment."},
+        {"question": "Can patients cancel or reschedule appointments?", "response": "Yes, up to twelve hours before the appointment."},
+        {"question": "Should confirmations be sent by email, SMS, or both?", "response": "Email confirmation is sufficient initially."},
+        {"question": "Which staff members can manage appointments?", "response": "Reception staff and clinic administrators."}
+      ],
+      "acceptance_criteria": [
+        "Doctor profiles and services are visible.",
+        "Patients can book available thirty-minute slots.",
+        "Patients can cancel or reschedule within the agreed time limit.",
+        "Booking confirmation is provided by email.",
+        "Authorized clinic staff can manage appointments."
+      ],
+      "evidence_examples": [
+        {"type": "screenshots", "description": "Doctor listings and appointment selection screens.", "supports": ["FR001", "FR002"]},
+        {"type": "video", "description": "Appointment booking and cancellation demonstration.", "supports": ["FR002", "FR003"]},
+        {"type": "test_result", "description": "Staff permission and appointment management tests.", "supports": ["FR004"]}
+      ],
+      "sample_assessment": [
+        {"criterion": "Patients can select appointment slots.", "status": "Supported", "explanation": "The recording demonstrates selection of an available slot.", "limitation": "It does not establish that simultaneous bookings are prevented."},
+        {"criterion": "Email confirmation is delivered.", "status": "Insufficient Evidence", "explanation": "No email delivery evidence was supplied.", "limitation": "A confirmation screen does not prove email delivery."}
+      ]
+    },
+    {
+      "id": "SC007",
+      "name": "Business Analytics Dashboard",
+      "category": "analytics_dashboard",
+      "original_request": "Build a dashboard for management to understand company performance. Show sales, monthly revenue, expenses and comparisons. We should be able to filter by date.",
+      "requirements": [
+        {"code": "FR001", "type": "functional", "title": "Sales overview", "description": "Display sales performance information.", "priority": "High"},
+        {"code": "FR002", "type": "functional", "title": "Revenue reporting", "description": "Display monthly revenue information.", "priority": "High"},
+        {"code": "FR003", "type": "functional", "title": "Expense reporting", "description": "Display expense information.", "priority": "High"},
+        {"code": "FR004", "type": "functional", "title": "Date filters", "description": "Allow management to filter dashboard information by date.", "priority": "High"},
+        {"code": "FR005", "type": "functional", "title": "Performance comparison", "description": "Allow comparison of business performance across periods.", "priority": "Medium"}
+      ],
+      "ambiguities": [
+        "Data source is not identified.",
+        "Revenue and expense calculations are unspecified.",
+        "Comparison periods are unclear.",
+        "Dashboard access permissions are not defined."
+      ],
+      "clarification_questions": [
+        "Where will the dashboard obtain sales and financial data?",
+        "How should revenue and expenses be calculated?",
+        "Should comparisons be monthly, quarterly, or yearly?",
+        "Who should have access to the dashboard?"
+      ],
+      "sample_client_responses": [
+        {"question": "Where will the dashboard obtain sales and financial data?", "response": "From our existing business database."},
+        {"question": "How should revenue and expenses be calculated?", "response": "Use the approved revenue and expense fields in our database."},
+        {"question": "Should comparisons be monthly, quarterly, or yearly?", "response": "Monthly and quarterly comparisons."},
+        {"question": "Who should have access to the dashboard?", "response": "Management users only."}
+      ],
+      "acceptance_criteria": [
+        "Sales, revenue and expenses are displayed.",
+        "Date filters update the displayed information.",
+        "Monthly and quarterly comparisons are available.",
+        "Displayed values correspond to the agreed source fields.",
+        "Only authorized management users can access the dashboard."
+      ],
+      "evidence_examples": [
+        {"type": "screenshot", "description": "Dashboard showing sales, revenue and expense charts.", "supports": ["FR001", "FR002", "FR003"]},
+        {"type": "video", "description": "Demonstration of changing date filters and comparisons.", "supports": ["FR004", "FR005"]},
+        {"type": "test_result", "description": "Comparison of dashboard values against source database records.", "supports": ["FR001", "FR002", "FR003"]}
+      ],
+      "sample_assessment": [
+        {"criterion": "Dashboard displays revenue and expenses.", "status": "Supported", "explanation": "The submitted screenshot displays both metrics.", "limitation": "The screenshot alone cannot verify their numerical accuracy."},
+        {"criterion": "Date filters update the results.", "status": "Insufficient Evidence", "explanation": "No interaction recording or filter test was supplied.", "limitation": "Static images cannot establish filter functionality."}
+      ]
+    },
+    {
+      "id": "SC008",
+      "name": "CRM and Customer Management System",
+      "category": "crm",
+      "original_request": "We need a simple CRM for our sales team. They should add customers, update contact details, record interactions and see the status of each sales opportunity.",
+      "requirements": [
+        {"code": "FR001", "type": "functional", "title": "Customer records", "description": "Allow authorized users to create and manage customer records.", "priority": "High"},
+        {"code": "FR002", "type": "functional", "title": "Interaction history", "description": "Record customer communication and interactions.", "priority": "High"},
+        {"code": "FR003", "type": "functional", "title": "Opportunity tracking", "description": "Track sales opportunities and their current status.", "priority": "High"},
+        {"code": "FR004", "type": "functional", "title": "Customer search", "description": "Allow users to search for customer records.", "priority": "Medium"}
+      ],
+      "ambiguities": [
+        "Customer record fields are unspecified.",
+        "Opportunity status stages are not defined.",
+        "Interaction types are unclear.",
+        "Sales user permissions are unspecified."
+      ],
+      "clarification_questions": [
+        "Which customer fields should be stored?",
+        "Which sales opportunity stages should be supported?",
+        "Which interaction types should be recorded?",
+        "Should sales users see all customer records or only assigned records?"
+      ],
+      "sample_client_responses": [
+        {"question": "Which customer fields should be stored?", "response": "Name, company, email, phone and address."},
+        {"question": "Which sales opportunity stages should be supported?", "response": "New, Contacted, Proposal, Negotiation and Won or Lost."},
+        {"question": "Which interaction types should be recorded?", "response": "Calls, emails and meetings."},
+        {"question": "Should sales users see all customer records or only assigned records?", "response": "Users should see only their assigned customers."}
+      ],
+      "acceptance_criteria": [
+        "Users can create and update customer records using agreed fields.",
+        "Calls, emails and meetings can be recorded.",
+        "Opportunities can move through the agreed stages.",
+        "Users can search customer records.",
+        "Sales users can access only their assigned customer records."
+      ],
+      "evidence_examples": [
+        {"type": "video", "description": "Creating a customer and updating its details.", "supports": ["FR001"]},
+        {"type": "screenshot", "description": "Customer interaction history and opportunity stages.", "supports": ["FR002", "FR003"]},
+        {"type": "test_result", "description": "Customer search and user access tests.", "supports": ["FR004"]}
+      ],
+      "sample_assessment": [
+        {"criterion": "Opportunity stages are available.", "status": "Supported", "explanation": "The submitted screen shows the agreed sales stages.", "limitation": "It does not prove that status changes are saved correctly."},
+        {"criterion": "Users can only access assigned customers.", "status": "Insufficient Evidence", "explanation": "No access-control test was submitted.", "limitation": "The displayed customer list cannot prove permission enforcement."}
+      ]
+    },
+    {
+      "id": "SC009",
+      "name": "Hotel Booking Website",
+      "category": "booking_hospitality",
+      "original_request": "Create a hotel website where customers can see rooms, check availability, book rooms and receive confirmation. Hotel staff should manage reservations.",
+      "requirements": [
+        {"code": "FR001", "type": "functional", "title": "Room catalogue", "description": "Display room types, descriptions, images and prices.", "priority": "High"},
+        {"code": "FR002", "type": "functional", "title": "Availability search", "description": "Allow customers to check room availability for selected dates.", "priority": "High"},
+        {"code": "FR003", "type": "functional", "title": "Room reservation", "description": "Allow customers to reserve available rooms.", "priority": "High"},
+        {"code": "FR004", "type": "functional", "title": "Reservation management", "description": "Allow hotel staff to view and manage reservations.", "priority": "High"}
+      ],
+      "ambiguities": [
+        "Check-in and check-out rules are not specified.",
+        "Room capacity and guest limits are unclear.",
+        "Cancellation and refund rules are missing.",
+        "Reservation confirmation method is unspecified."
+      ],
+      "clarification_questions": [
+        "What are the check-in and check-out times?",
+        "What is the maximum guest capacity for each room type?",
+        "What cancellation and refund rules should apply?",
+        "How should customers receive reservation confirmations?"
+      ],
+      "sample_client_responses": [
+        {"question": "What are the check-in and check-out times?", "response": "Check-in at 2 PM and check-out at 11 AM."},
+        {"question": "What is the maximum guest capacity for each room type?", "response": "Two guests for standard rooms and four for family rooms."},
+        {"question": "What cancellation and refund rules should apply?", "response": "Free cancellation up to 24 hours before arrival."},
+        {"question": "How should customers receive reservation confirmations?", "response": "Email confirmation."}
+      ],
+      "acceptance_criteria": [
+        "Room types, descriptions and prices are displayed.",
+        "Customers can search availability for selected dates.",
+        "Reservations follow the agreed guest capacity and stay rules.",
+        "Cancellation follows the agreed policy.",
+        "Hotel staff can manage reservations."
+      ],
+      "evidence_examples": [
+        {"type": "screenshots", "description": "Room catalogue and availability search screens.", "supports": ["FR001", "FR002"]},
+        {"type": "video", "description": "Reservation and cancellation demonstration.", "supports": ["FR003"]},
+        {"type": "test_result", "description": "Reservation management and room capacity tests.", "supports": ["FR004"]}
+      ],
+      "sample_assessment": [
+        {"criterion": "Room availability can be searched.", "status": "Supported", "explanation": "A recording demonstrates an availability search.", "limitation": "It does not establish correct availability under simultaneous booking attempts."},
+        {"criterion": "Cancellation follows the agreed policy.", "status": "Insufficient Evidence", "explanation": "No cancellation test was supplied.", "limitation": "The policy displayed on a page does not prove the system enforces it."}
+      ]
+    },
+    {
+      "id": "SC010",
+      "name": "Portfolio and Personal Website",
+      "category": "portfolio",
+      "original_request": "I want a personal portfolio website to showcase my projects and skills. Include an about section, contact details and a way for people to download my resume.",
+      "requirements": [
+        {"code": "FR001", "type": "functional", "title": "About section", "description": "Display personal or professional information.", "priority": "High"},
+        {"code": "FR002", "type": "functional", "title": "Skills section", "description": "Display relevant skills and areas of expertise.", "priority": "Medium"},
+        {"code": "FR003", "type": "functional", "title": "Project showcase", "description": "Display selected projects and descriptions.", "priority": "High"},
+        {"code": "FR004", "type": "functional", "title": "Resume download", "description": "Allow visitors to download the resume.", "priority": "Medium"},
+        {"code": "FR005", "type": "functional", "title": "Contact information", "description": "Display contact information or a contact method.", "priority": "High"}
+      ],
+      "ambiguities": [
+        "The number of projects to display is unknown.",
+        "Resume file format is unspecified.",
+        "The contact method is unclear.",
+        "Design preferences are not defined."
+      ],
+      "clarification_questions": [
+        "How many projects should be included?",
+        "Should the resume be available as a PDF?",
+        "Should visitors contact you through a form or displayed contact details?",
+        "Do you have a preferred design style?"
+      ],
+      "sample_client_responses": [
+        {"question": "How many projects should be included?", "response": "Six selected projects."},
+        {"question": "Should the resume be available as a PDF?", "response": "Yes, PDF format."},
+        {"question": "Should visitors contact you through a form or displayed contact details?", "response": "Both a contact form and email address."},
+        {"question": "Do you have a preferred design style?", "response": "Simple, professional and minimal."}
+      ],
+      "acceptance_criteria": [
+        "The about and skills sections display the agreed information.",
+        "Six selected projects are displayed.",
+        "Visitors can download the resume in PDF format.",
+        "Contact information and the contact form are available.",
+        "The website follows the agreed minimal design direction."
+      ],
+      "evidence_examples": [
+        {"type": "screenshots", "description": "About, skills and project showcase screenshots.", "supports": ["FR001", "FR002", "FR003"]},
+        {"type": "video", "description": "Resume PDF download and contact form demonstration.", "supports": ["FR004", "FR005"]},
+        {"type": "url", "description": "Link to the deployed portfolio website.", "supports": ["FR001", "FR003", "FR004"]}
+      ],
+      "sample_assessment": [
+        {"criterion": "Six projects are displayed.", "status": "Supported", "explanation": "The submitted screenshot shows six project entries.", "limitation": "The screenshot does not verify whether all project links work."},
+        {"criterion": "Resume can be downloaded.", "status": "Insufficient Evidence", "explanation": "The resume link is visible, but no download demonstration was supplied.", "limitation": "A visible link does not prove the file is accessible or downloadable."}
+      ]
+    }
+  ]
+}

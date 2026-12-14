@@ -1,0 +1,138 @@
+
+[
+  {
+    "id": "MI001",
+    "name": "Missing Functional Details",
+    "finding_type": "Missing Information",
+    "category": "Functional Requirements",
+    "description": "The client mentions a feature but does not explain how it should work.",
+    "severity": "Medium",
+    "detection_guidance": ["feature", "functionality", "should work", "allow users"]
+  },
+  {
+    "id": "MI002",
+    "name": "Missing User Roles",
+    "finding_type": "Missing Information",
+    "category": "User Management",
+    "description": "The client has not identified the different user roles or their permissions.",
+    "severity": "Medium",
+    "detection_guidance": ["user roles", "permissions", "admin", "customer", "staff"]
+  },
+  {
+    "id": "MI003",
+    "name": "Missing Platform Details",
+    "finding_type": "Missing Information",
+    "category": "Technical Requirements",
+    "description": "The target platform or device compatibility has not been specified.",
+    "severity": "Medium",
+    "detection_guidance": ["mobile", "desktop", "browser", "platform", "device"]
+  },
+  {
+    "id": "MI004",
+    "name": "Missing Security Requirements",
+    "finding_type": "Missing Information",
+    "category": "Non-Functional Requirements",
+    "description": "Security, access control or data protection expectations have not been specified.",
+    "severity": "High",
+    "detection_guidance": ["security", "login", "authentication", "privacy", "data protection"]
+  },
+  {
+    "id": "MI005",
+    "name": "Missing Performance Expectations",
+    "finding_type": "Missing Information",
+    "category": "Performance Requirements",
+    "description": "The expected performance, response time or capacity has not been specified.",
+    "severity": "Medium",
+    "detection_guidance": ["performance", "response time", "speed", "users", "traffic"]
+  },
+  {
+    "id": "CT001",
+    "name": "Conflicting Platform Requirements",
+    "finding_type": "Contradiction",
+    "category": "Technical Requirements",
+    "description": "Different statements specify incompatible target platforms.",
+    "severity": "High",
+    "detection_guidance": ["mobile only", "desktop only", "mobile and desktop"]
+  },
+  {
+    "id": "CT002",
+    "name": "Conflicting Access Requirements",
+    "finding_type": "Contradiction",
+    "category": "User Management",
+    "description": "Different statements provide conflicting access or permission expectations.",
+    "severity": "High",
+    "detection_guidance": ["public access", "restricted access", "admin only", "all users"]
+  },
+  {
+    "id": "CT003",
+    "name": "Conflicting Payment Requirements",
+    "finding_type": "Contradiction",
+    "category": "Payment",
+    "description": "Different statements specify incompatible payment expectations.",
+    "severity": "High",
+    "detection_guidance": ["online payment", "cash only", "no payment", "payment gateway"]
+  },
+  {
+    "id": "CT004",
+    "name": "Conflicting Booking Requirements",
+    "finding_type": "Contradiction",
+    "category": "Scheduling",
+    "description": "Different statements specify incompatible booking or availability rules.",
+    "severity": "High",
+    "detection_guidance": ["multiple bookings", "one booking", "exclusive slot", "shared slot"]
+  },
+  {
+    "id": "CT005",
+    "name": "Conflicting Delivery Expectations",
+    "finding_type": "Contradiction",
+    "category": "Project Scope",
+    "description": "Different statements specify incompatible deliverables or project scope.",
+    "severity": "Medium",
+    "detection_guidance": ["include", "exclude", "not required", "must include"]
+  },
+  {
+    "id": "AS001",
+    "name": "Assumed User Experience",
+    "finding_type": "Assumption",
+    "category": "User Experience",
+    "description": "A particular user experience or navigation approach may be assumed without client confirmation.",
+    "severity": "Low",
+    "detection_guidance": ["easy to use", "user friendly", "simple interface"]
+  },
+  {
+    "id": "AS002",
+    "name": "Assumed Technology Choice",
+    "finding_type": "Assumption",
+    "category": "Technical Requirements",
+    "description": "A technology, framework or platform choice may be assumed without client confirmation.",
+    "severity": "Medium",
+    "detection_guidance": ["technology", "framework", "database", "hosting"]
+  },
+  {
+    "id": "AS003",
+    "name": "Assumed Third-Party Integration",
+    "finding_type": "Assumption",
+    "category": "Integration",
+    "description": "An external service or integration may be expected without explicit confirmation.",
+    "severity": "Medium",
+    "detection_guidance": ["email service", "SMS", "payment gateway", "third party"]
+  },
+  {
+    "id": "AS004",
+    "name": "Assumed Content Responsibility",
+    "finding_type": "Assumption",
+    "category": "Content",
+    "description": "Responsibility for supplying or creating project content may be assumed.",
+    "severity": "Medium",
+    "detection_guidance": ["content", "images", "text", "product descriptions"]
+  },
+  {
+    "id": "AS005",
+    "name": "Assumed Maintenance Responsibility",
+    "finding_type": "Assumption",
+    "category": "Maintenance",
+    "description": "Responsibility for future maintenance and updates may be assumed.",
+    "severity": "Medium",
+    "detection_guidance": ["maintenance", "updates", "support", "ongoing"]
+  }
+]

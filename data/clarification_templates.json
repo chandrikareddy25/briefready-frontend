@@ -1,0 +1,325 @@
+{
+  "dataset_version": "1.0",
+  "templates": [
+    {
+      "id": "CT001",
+      "category": "project_scope",
+      "topic": "Main purpose",
+      "question_template": "What is the primary purpose of the {project_type}, and what should its intended users be able to accomplish?",
+      "why_it_matters": "Clarifies the main objective and expected outcome of the project.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT002",
+      "category": "project_scope",
+      "topic": "Included features",
+      "question_template": "Which specific features and functions must be included in the project?",
+      "why_it_matters": "Establishes the expected feature scope and helps prevent important requirements from being overlooked.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT003",
+      "category": "project_scope",
+      "topic": "Excluded features",
+      "question_template": "Are there any features, services, or activities that should explicitly be excluded from this project?",
+      "why_it_matters": "Defines scope boundaries and prevents assumptions about additional work.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT004",
+      "category": "users_and_roles",
+      "topic": "Target users",
+      "question_template": "Who will use the system, and what distinct types of users should it support?",
+      "why_it_matters": "Identifies the intended audience and the user groups the solution must accommodate.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT005",
+      "category": "users_and_roles",
+      "topic": "User permissions",
+      "question_template": "Should different user types have different permissions? If so, what should each type be allowed to view or do?",
+      "why_it_matters": "Clarifies access restrictions and responsibilities for each user type.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT006",
+      "category": "design",
+      "topic": "Design expectations",
+      "question_template": "What design style, layout, colours, and overall appearance are expected for the solution?",
+      "why_it_matters": "Converts subjective design expectations into clearer requirements.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT007",
+      "category": "design",
+      "topic": "Design reference",
+      "question_template": "Are there any reference websites, screenshots, brand guidelines, or examples that demonstrate the preferred design?",
+      "why_it_matters": "Provides shared visual references and reduces uncertainty about the intended design.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT008",
+      "category": "platform",
+      "topic": "Supported devices",
+      "question_template": "Which devices should the solution support: desktop, tablet, mobile, or all of them?",
+      "why_it_matters": "Determines device compatibility and responsive design requirements.",
+      "response_type": "choice_or_text"
+    },
+    {
+      "id": "CT009",
+      "category": "platform",
+      "topic": "Browser support",
+      "question_template": "Are there specific browsers, operating systems, or minimum versions that the solution must support?",
+      "why_it_matters": "Clarifies compatibility expectations and any platform restrictions.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT010",
+      "category": "authentication",
+      "topic": "Login requirements",
+      "question_template": "Should the system be publicly accessible, or must users sign in before accessing some or all features?",
+      "why_it_matters": "Defines access requirements and identifies whether authentication is necessary.",
+      "response_type": "choice_or_text"
+    },
+    {
+      "id": "CT011",
+      "category": "authentication",
+      "topic": "Account management",
+      "question_template": "If user accounts are required, should users be able to register, sign in, reset passwords, and manage their account details?",
+      "why_it_matters": "Clarifies which account-related functions are required instead of assuming that all account features are needed.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT012",
+      "category": "content",
+      "topic": "Content ownership",
+      "question_template": "Who will provide the text, images, documents, and other content, and who will be responsible for maintaining them?",
+      "why_it_matters": "Identifies content responsibilities and prevents assumptions about who must create or update project content.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT013",
+      "category": "content",
+      "topic": "Content management",
+      "question_template": "Should administrators or other authorised users be able to add, edit, publish, and remove content?",
+      "why_it_matters": "Clarifies whether content management functionality and publishing permissions are required.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT014",
+      "category": "data",
+      "topic": "Data collection",
+      "question_template": "What information should the system collect or receive, and which fields are mandatory?",
+      "why_it_matters": "Defines data requirements, mandatory fields, and expected input behaviour.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT015",
+      "category": "data",
+      "topic": "Data storage",
+      "question_template": "How should submitted information be stored and retained, and should users or administrators be able to view, update, or delete it?",
+      "why_it_matters": "Clarifies data storage, retention, and management expectations.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT016",
+      "category": "integrations",
+      "topic": "External integrations",
+      "question_template": "Does the solution need to exchange data or interact with any external services, APIs, software, or existing systems? If so, which ones?",
+      "why_it_matters": "Identifies integration requirements and the systems involved.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT017",
+      "category": "payments",
+      "topic": "Payment methods",
+      "question_template": "If payments are required, which payment methods and payment providers should be supported?",
+      "why_it_matters": "Clarifies payment functionality and the providers or methods involved.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT018",
+      "category": "notifications",
+      "topic": "Notification channels",
+      "question_template": "If notifications are required, how should users receive them: email, SMS, in-app messages, or another channel?",
+      "why_it_matters": "Identifies the required communication channels without assuming that every channel is necessary.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT019",
+      "category": "search_and_filters",
+      "topic": "Search functionality",
+      "question_template": "What information should users be able to search for, and which filters, sorting options, or search fields are required?",
+      "why_it_matters": "Defines search behaviour and the expected way users locate information.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT020",
+      "category": "booking",
+      "topic": "Booking rules",
+      "question_template": "If booking or reservations are required, what rules should apply to availability, time slots, booking limits, confirmations, and cancellations?",
+      "why_it_matters": "Clarifies booking conditions and restrictions before implementation.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT021",
+      "category": "reporting",
+      "topic": "Reports and dashboards",
+      "question_template": "If reports or dashboards are required, what information, metrics, charts, or summaries should they display?",
+      "why_it_matters": "Identifies reporting requirements and the information users need to see.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT022",
+      "category": "performance",
+      "topic": "Performance expectations",
+      "question_template": "Are there measurable expectations for page loading time, processing speed, response time, or the number of users the system should handle?",
+      "why_it_matters": "Makes performance expectations more specific and measurable.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT023",
+      "category": "security",
+      "topic": "Security expectations",
+      "question_template": "Are there specific security, privacy, data protection, or access-control requirements that the solution must follow?",
+      "why_it_matters": "Identifies security and privacy expectations that may affect the system design.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT024",
+      "category": "availability",
+      "topic": "Availability",
+      "question_template": "What availability is expected from the system, and are there any permitted maintenance windows or acceptable downtime limits?",
+      "why_it_matters": "Clarifies service availability requirements and acceptable interruptions.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT025",
+      "category": "file_handling",
+      "topic": "File uploads",
+      "question_template": "If file uploads are required, which file formats and maximum file sizes should the system accept?",
+      "why_it_matters": "Defines file upload restrictions and supported formats.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT026",
+      "category": "languages",
+      "topic": "Language support",
+      "question_template": "Should the solution support multiple languages? If so, which languages and which parts of the system should be translated?",
+      "why_it_matters": "Clarifies language and localization requirements.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT027",
+      "category": "accessibility",
+      "topic": "Accessibility",
+      "question_template": "Are there specific accessibility requirements, such as keyboard navigation, screen-reader support, captions, or text contrast?",
+      "why_it_matters": "Identifies accessibility expectations that should be considered during design and development.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT028",
+      "category": "timeline_and_budget",
+      "topic": "Project deadline",
+      "question_template": "What is the required completion date, and are there any important intermediate milestones or delivery dates?",
+      "why_it_matters": "Establishes the delivery schedule and identifies time constraints.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT029",
+      "category": "timeline_and_budget",
+      "topic": "Budget",
+      "question_template": "Is there an agreed project budget or spending limit, including any costs for hosting, subscriptions, licences, or external services?",
+      "why_it_matters": "Identifies financial constraints and potential external costs.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT030",
+      "category": "maintenance",
+      "topic": "Post-delivery support",
+      "question_template": "Who will be responsible for maintenance, updates, bug fixes, and technical support after delivery, and for how long?",
+      "why_it_matters": "Clarifies post-delivery responsibilities and support expectations.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT031",
+      "category": "acceptance",
+      "topic": "Completion conditions",
+      "question_template": "What specific, verifiable conditions must be satisfied before the project can be considered complete?",
+      "why_it_matters": "Establishes clear completion conditions that can be checked against the agreed requirements.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT032",
+      "category": "acceptance",
+      "topic": "Testing and approval",
+      "question_template": "Who will review and test the completed work, and what review or approval process should be followed before final acceptance?",
+      "why_it_matters": "Clarifies who evaluates the delivered work and how formal acceptance will take place.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT033",
+      "category": "revisions",
+      "topic": "Revision limits",
+      "question_template": "How many rounds of revisions are included, and how should additional revisions or requests outside the agreed scope be handled?",
+      "why_it_matters": "Clarifies revision limits and how additional work will be treated.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT034",
+      "category": "dependencies",
+      "topic": "Third-party dependencies",
+      "question_template": "Does the project depend on any third-party services, subscriptions, licences, hosting, or client-provided resources? Who will arrange and pay for them?",
+      "why_it_matters": "Identifies external dependencies and clarifies responsibility for providing and funding them.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT035",
+      "category": "backup_and_recovery",
+      "topic": "Backup and recovery",
+      "question_template": "Should the system include automatic backups or a recovery process? If so, how frequently should backups occur and how quickly should information be recoverable?",
+      "why_it_matters": "Clarifies backup frequency and data recovery expectations.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT036",
+      "category": "migration",
+      "topic": "Existing data",
+      "question_template": "Does information from an existing system or dataset need to be transferred into the new solution? If so, what data and format are involved?",
+      "why_it_matters": "Identifies data migration work and the information that must be transferred.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT037",
+      "category": "scalability",
+      "topic": "Expected usage",
+      "question_template": "Approximately how many users, concurrent users, or transactions should the system support during normal and peak usage?",
+      "why_it_matters": "Helps establish capacity and scalability expectations.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT038",
+      "category": "workflow",
+      "topic": "Approval workflow",
+      "question_template": "Are there specific steps that require review, confirmation, or approval before a process can continue? Who is authorised to approve them?",
+      "why_it_matters": "Identifies approval stages, decision points, and the users responsible for them.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT039",
+      "category": "error_handling",
+      "topic": "Error handling",
+      "question_template": "What should happen when an operation fails, required information is invalid or missing, or an external service becomes unavailable?",
+      "why_it_matters": "Clarifies expected behaviour when errors or service failures occur.",
+      "response_type": "text"
+    },
+    {
+      "id": "CT040",
+      "category": "deliverables",
+      "topic": "Final deliverables",
+      "question_template": "What exactly must be handed over at the end, such as source code, design files, documentation, deployment, credentials, or user guides? Who will own these deliverables after handover?",
+      "why_it_matters": "Defines the final delivery package, ownership, and handover expectations.",
+      "response_type": "text"
+    }
+  ]
+}

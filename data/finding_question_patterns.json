@@ -1,0 +1,89 @@
+
+{
+  "topics": [
+    {
+      "id": "booking_availability",
+      "keywords": ["booking", "appointment", "reservation", "availability", "time slot", "cancellation", "check-in", "check-out"]
+    },
+    {
+      "id": "user_roles_permissions",
+      "keywords": ["user roles", "user types", "permissions", "access rights", "administrator", "admin access", "authorization", "who can access"]
+    },
+    {
+      "id": "user_volume",
+      "keywords": ["registered users", "active users", "concurrent users", "user volume", "peak usage", "number of users"]
+    },
+    {
+      "id": "security_privacy",
+      "keywords": ["security", "privacy", "data protection", "encryption", "personal information", "sensitive data", "secure access"]
+    },
+    {
+      "id": "authentication",
+      "keywords": ["login", "sign up", "registration", "password", "authentication", "account recovery", "two factor"]
+    },
+    {
+      "id": "payments",
+      "keywords": ["payment", "online payment", "payment gateway", "billing", "invoice", "refund", "subscription", "pricing"]
+    },
+    {
+      "id": "integrations",
+      "keywords": ["integration", "third party", "external service", "api", "payment gateway integration", "email service"]
+    },
+    {
+      "id": "content",
+      "keywords": ["content", "website text", "product descriptions", "images", "documents", "content approval", "content ownership"]
+    },
+    {
+      "id": "design_branding",
+      "keywords": ["design", "branding", "logo", "colour scheme", "layout", "user interface", "user experience", "responsive design"]
+    },
+    {
+      "id": "platform_devices",
+      "keywords": ["platform", "mobile", "desktop", "browser", "operating system", "device compatibility", "hosting"]
+    },
+    {
+      "id": "functionality_workflows",
+      "keywords": ["functionality", "workflow", "business process", "features", "form submission", "notifications", "approval workflow"]
+    },
+    {
+      "id": "data_reporting",
+      "keywords": ["data source", "database", "reports", "dashboard", "analytics", "kpi", "metrics", "data export"]
+    },
+    {
+      "id": "performance_scalability",
+      "keywords": ["performance", "scalability", "response time", "load capacity", "peak traffic", "system capacity", "high availability"]
+    },
+    {
+      "id": "maintenance_support",
+      "keywords": ["maintenance", "technical support", "bug fixes", "updates", "ongoing support", "system maintenance"]
+    },
+    {
+      "id": "deliverables_ownership",
+      "keywords": ["deliverables", "source code", "source files", "handover", "ownership", "intellectual property", "editable files"]
+    },
+    {
+      "id": "timeline_budget",
+      "keywords": ["deadline", "timeline", "milestone", "project duration", "budget", "cost", "delivery date"]
+    },
+    {
+      "id": "accessibility",
+      "keywords": ["accessibility", "screen reader", "keyboard navigation", "wcag", "disability support"]
+    },
+    {
+      "id": "shipping_returns",
+      "keywords": ["shipping", "delivery charges", "returns", "exchange", "order tracking", "shipping address"]
+    },
+    {
+      "id": "education_assessment",
+      "keywords": ["course", "student", "teacher", "assignment", "exam", "assessment", "grading", "learning material"]
+    },
+    {
+      "id": "healthcare_records",
+      "keywords": ["patient records", "medical records", "doctor", "clinical data", "health information", "medical history"]
+    },
+    {
+      "id": "marketing_campaigns",
+      "keywords": ["marketing", "campaign", "target audience", "leads", "conversion", "advertising", "social media"]
+    }
+  ]
+}

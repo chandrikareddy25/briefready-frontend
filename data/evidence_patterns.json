@@ -1,0 +1,254 @@
+
+{
+  "dataset_version": "1.0",
+  "patterns": [
+    {
+      "id": "EP001",
+      "name": "Visual layout evidence",
+      "criterion_type": "design",
+      "evidence_types": ["screenshot", "image", "url"],
+      "positive_indicators": ["Expected page elements are visible", "Layout resembles the approved design"],
+      "limitations": ["A screenshot cannot establish responsive behaviour across all devices", "Visual similarity does not prove functionality"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP002",
+      "name": "Responsive design evidence",
+      "criterion_type": "responsive_design",
+      "evidence_types": ["screenshots", "images", "url", "video"],
+      "positive_indicators": ["Evidence shows layouts at multiple screen sizes", "Content remains accessible at the shown sizes"],
+      "limitations": ["A single screen size cannot establish full responsiveness", "Screenshots do not prove behaviour on every device"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP003",
+      "name": "Navigation evidence",
+      "criterion_type": "navigation",
+      "evidence_types": ["video", "url", "test_result"],
+      "positive_indicators": ["Navigation links lead to the expected destinations", "Required navigation options are available"],
+      "limitations": ["A static screenshot cannot prove that navigation links work", "Only the demonstrated paths are covered"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP004",
+      "name": "Form appearance evidence",
+      "criterion_type": "form_design",
+      "evidence_types": ["screenshot", "image", "url"],
+      "positive_indicators": ["Required form fields are visible", "Labels and input controls are identifiable"],
+      "limitations": ["Appearance does not prove successful form submission", "A screenshot cannot establish validation behaviour"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP005",
+      "name": "Form functionality evidence",
+      "criterion_type": "form_functionality",
+      "evidence_types": ["video", "test_result", "url", "document"],
+      "positive_indicators": ["A submission process is demonstrated", "Expected validation or confirmation behaviour is documented"],
+      "limitations": ["A successful example does not prove every input combination works", "Evidence may not cover error cases"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP006",
+      "name": "Authentication evidence",
+      "criterion_type": "authentication",
+      "evidence_types": ["video", "test_result", "document", "url"],
+      "positive_indicators": ["Login or registration flow is demonstrated", "Expected authentication responses are documented"],
+      "limitations": ["Screenshots alone cannot prove authentication security", "A demonstrated login does not establish protection against all unauthorized access"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP007",
+      "name": "Search functionality evidence",
+      "criterion_type": "search",
+      "evidence_types": ["video", "test_result", "url", "document"],
+      "positive_indicators": ["Search input is demonstrated", "Results correspond to the demonstrated query"],
+      "limitations": ["A small number of examples cannot prove search accuracy for all queries", "Search performance is not established by appearance alone"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP008",
+      "name": "Filtering and sorting evidence",
+      "criterion_type": "filtering",
+      "evidence_types": ["video", "test_result", "url", "document"],
+      "positive_indicators": ["Selected filters change the displayed results", "Sorting changes the order as demonstrated"],
+      "limitations": ["Evidence may not cover every filter combination", "A screenshot of selected filters does not prove correct filtering"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP009",
+      "name": "Payment flow evidence",
+      "criterion_type": "payments",
+      "keywords": [
+        "payment",
+        "payments",
+        "payment processing",
+        "online payment",
+        "online payments",
+        "payment gateway",
+        "transaction",
+        "successful payment",
+        "failed payment",
+        "payment status"
+      ],
+      "evidence_types": [
+        "video",
+        "test_result",
+        "document"
+      ],
+      "positive_indicators": [
+        "Payment steps are demonstrated",
+        "A test transaction result or provider confirmation is supplied",
+        "Successful and failed payment statuses are demonstrated or documented"
+      ],
+      "limitations": [
+        "A visual payment screen does not prove successful processing",
+        "Test evidence does not establish production payment readiness",
+        "A transaction confirmation alone does not establish refund or settlement behaviour"
+      ],
+      "possible_outcomes": [
+        "Supported",
+        "Partially Supported",
+        "Insufficient Evidence"
+      ]
+    },
+    {
+      "id": "EP010",
+      "name": "Booking functionality evidence",
+      "criterion_type": "booking",
+      "evidence_types": ["video", "test_result", "url", "document"],
+      "positive_indicators": ["Availability selection is demonstrated", "A booking confirmation or test result is supplied"],
+      "limitations": ["One successful booking does not prove all availability rules", "Cancellation and rescheduling require separate evidence"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP011",
+      "name": "Dashboard and chart evidence",
+      "criterion_type": "dashboard",
+      "evidence_types": ["screenshot", "image", "url", "document"],
+      "positive_indicators": ["Required metrics and visualizations are visible", "Displayed labels and reporting sections match the criterion"],
+      "limitations": ["A screenshot cannot establish the accuracy of underlying data", "It does not prove that charts update correctly"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP012",
+      "name": "Data accuracy evidence",
+      "criterion_type": "data_accuracy",
+      "evidence_types": ["test_result", "document", "spreadsheet"],
+      "positive_indicators": ["Expected and actual values are compared", "Test cases and their results are provided"],
+      "limitations": ["A few test cases cannot establish accuracy across all records", "The source and reliability of test data may need confirmation"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP013",
+      "name": "File upload evidence",
+      "criterion_type": "file_upload",
+      "evidence_types": ["video", "test_result", "document"],
+      "positive_indicators": ["A file upload is demonstrated", "The uploaded file is shown as successfully received"],
+      "limitations": ["One file does not prove support for every format or file size", "Security scanning and storage behaviour need separate evidence"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP014",
+      "name": "Notification evidence",
+      "criterion_type": "notifications",
+      "evidence_types": ["screenshot", "video", "test_result", "document"],
+      "positive_indicators": ["The expected notification is demonstrated or documented", "The relevant trigger and recipient are identified"],
+      "limitations": ["A displayed notification does not prove reliable delivery", "Different notification channels may need separate verification"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP015",
+      "name": "API integration evidence",
+      "criterion_type": "integration",
+      "evidence_types": ["test_result", "document", "video"],
+      "positive_indicators": ["A request and corresponding response are demonstrated", "Expected integration behaviour is documented"],
+      "limitations": ["A successful example does not prove reliability under all conditions", "Credentials and security handling require separate review"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP016",
+      "name": "Performance evidence",
+      "criterion_type": "performance",
+      "evidence_types": ["test_result", "document", "video"],
+      "positive_indicators": ["Measured response times or load-test results are supplied", "The test conditions are described"],
+      "limitations": ["Results depend on the testing environment", "A small test does not establish performance under every usage level"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP017",
+      "name": "Accessibility evidence",
+      "criterion_type": "accessibility",
+      "evidence_types": ["test_result", "document", "video"],
+      "positive_indicators": ["Accessibility checks or test results are provided", "Keyboard or assistive-technology behaviour is demonstrated"],
+      "limitations": ["A limited test does not establish complete accessibility compliance", "Different assistive technologies may behave differently"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP018",
+      "name": "Security evidence",
+      "criterion_type": "security",
+      "evidence_types": ["test_result", "document"],
+      "positive_indicators": ["Security test results are supplied", "Relevant security controls are documented"],
+      "limitations": ["Documentation alone does not prove security", "A limited test cannot guarantee the absence of vulnerabilities"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP019",
+      "name": "Documentation and handover evidence",
+      "criterion_type": "documentation",
+      "evidence_types": ["pdf", "docx", "document", "url"],
+      "positive_indicators": ["Required documents are provided", "The supplied materials cover the agreed handover items"],
+      "limitations": ["Document presence does not guarantee completeness or accuracy", "Instructions may need practical review"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+    {
+      "id": "EP020",
+      "name": "Deployment evidence",
+      "criterion_type": "deployment",
+      "evidence_types": ["url", "screenshot", "video", "document"],
+      "positive_indicators": ["A deployment URL is provided", "The deployed application can be accessed and its relevant pages are demonstrated"],
+      "limitations": ["A working URL at one moment does not establish long-term availability", "Deployment evidence does not prove every feature works correctly"],
+      "possible_outcomes": ["Supported", "Partially Supported", "Insufficient Evidence"]
+    },
+
+    {
+      "id": "EP021",
+      "name": "Shopping cart functionality evidence",
+      "criterion_type": "shopping_cart",
+      "keywords": [
+        "shopping cart",
+        "add to cart",
+        "view cart",
+        "update cart",
+        "remove from cart",
+        "cart quantity",
+        "cart items",
+        "cart total"
+      ],
+      "evidence_types": [
+        "screenshots",
+        "video",
+        "test_result",
+        "document"
+      ],
+      "positive_indicators": [
+        "Adding a product to the cart is demonstrated",
+        "Cart items and quantities are displayed correctly",
+        "Updating product quantities is demonstrated",
+        "Removing products from the cart is demonstrated",
+        "Cart totals update according to the demonstrated changes"
+      ],
+      "limitations": [
+        "A static screenshot cannot prove that cart operations work",
+        "A limited demonstration does not establish all cart scenarios",
+        "Displayed totals do not independently prove correct price calculations",
+        "Cart persistence across sessions requires separate evidence"
+      ],
+      "possible_outcomes": [
+        "Supported",
+        "Partially Supported",
+        "Insufficient Evidence"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+
+# ==========================================
+# BriefReady - Git Ignore Configuration
+# ==========================================
+
+# Environment variables and API secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend dependencies
+node_modules/
+
+# Frontend build files
+dist/
+build/
+.vite/
+.vercel/
+coverage/
+*.tsbuildinfo
+
+# SQLite database files
+data/*.db*
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Uploaded files and generated reports
+data/reports/
+data/uploads/
+uploads/
+exports/
+generated_reports/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.cache/
+
+# Compressed archives
+*.zip
+*.rar
+*.7z
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

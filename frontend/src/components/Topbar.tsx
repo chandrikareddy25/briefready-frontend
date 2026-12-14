@@ -1,0 +1,2 @@
+import type {PageKey} from '../types'
+export default function Topbar({page}:{page:PageKey}){return <header className="topbar"><div><span className="eyebrow">WORKSPACE</span><strong>{page}</strong></div><span className="avatar">BR</span></header>}

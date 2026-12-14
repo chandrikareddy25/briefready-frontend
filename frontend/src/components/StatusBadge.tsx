@@ -1,0 +1,1 @@
+export default function StatusBadge({status}:{status?:string}){const s=(status||'Pending').toLowerCase().replace(/ /g,'-');return <span className={`pill status-${s}`}>{status||'Pending'}</span>}
